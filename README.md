@@ -7,6 +7,8 @@ davomat va ota-onalarga SMS. Bu omborda faqat tayyor fayllar turadi (kod yo'q).
 [TestTuzish-Setup.exe](https://github.com/firuzalimbabayev-rgb/testtuzish-yuklash/releases/latest/download/TestTuzish-Setup.exe)
 · o'rnatmasdan: [TestTuzish-Windows.zip](https://github.com/firuzalimbabayev-rgb/testtuzish-yuklash/releases/latest/download/TestTuzish-Windows.zip)
 
+**Android:** [TestTuzish.apk](https://github.com/firuzalimbabayev-rgb/testtuzish-yuklash/releases/latest/download/TestTuzish.apk)
+
 Windows "Windows protected your PC" desa: **More info** → **Run anyway**.
 («Система Windows защитила ваш компьютер»: **Подробнее** → **Выполнить в любом случае**.)
 
